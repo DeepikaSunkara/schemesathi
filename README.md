@@ -2,7 +2,8 @@
 
 Ask questions about government schemes in plain language and get answers with the exact source document and page. Built with Retrieval-Augmented Generation (RAG) over official documents.
 
-**Live demo:** [add your Streamlit link here]
+**Live demo:** https://schemesathi-c9z5kgtk8gxkgpk5prngapp.streamlit.app/
+_First load may take a minute on the free host._
 
 ![PM-KISAN answer](screenshots/pmkisan_answer.png)
 ![PM-JAY answer](screenshots/pmjay_answer.png)

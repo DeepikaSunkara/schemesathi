@@ -1,0 +1,57 @@
+[
+  {"question": "Who is eligible for PM-KISAN?", "expected_source": "pm_kisan_guidelines.pdf"},
+  {"question": "How much money do farmers get each year under PM-KISAN and in how many installments?", "expected_source": "pm_kisan_guidelines.pdf"},
+  {"question": "Which categories of people are excluded from PM-KISAN?", "expected_source": "pm_kisan_guidelines.pdf"},
+  {"question": "What happens to PM-KISAN eligibility if land is sold after 1 February 2019?", "expected_source": "pm_kisan_guidelines.pdf"},
+  {"question": "Within how much time should PM-KISAN grievances be disposed of?", "expected_source": "pm_kisan_guidelines.pdf"},
+
+  {"question": "How much is the monthly amount under the National Scholarship for Postgraduate Studies?", "expected_source": "nsp_scholarship_guidelines.pdf"},
+  {"question": "What is the age limit to apply for the postgraduate scholarship?", "expected_source": "nsp_scholarship_guidelines.pdf"},
+  {"question": "Can students doing a distance or part-time PG course get the scholarship?", "expected_source": "nsp_scholarship_guidelines.pdf"},
+  {"question": "What percentage of scholarship slots is reserved for women candidates?", "expected_source": "nsp_scholarship_guidelines.pdf"},
+  {"question": "Do students have to upload certificates on the scholarship portal?", "expected_source": "nsp_scholarship_guidelines.pdf"},
+
+  {"question": "What are the loan categories under PM Mudra Yojana?", "expected_source": "pm_mudra_factsheet.pdf"},
+  {"question": "What is the maximum collateral-free loan under PMMY?", "expected_source": "pm_mudra_factsheet.pdf"},
+  {"question": "What share of Mudra loan accounts belong to women?", "expected_source": "pm_mudra_factsheet.pdf"},
+  {"question": "Which institutions provide Mudra loans?", "expected_source": "pm_mudra_factsheet.pdf"},
+  {"question": "Who can get a Tarun Plus loan?", "expected_source": "pm_mudra_factsheet.pdf"},
+
+  {"question": "How is an EWS household defined under PMAY Urban?", "expected_source": "pmay_housing_guidelines.pdf"},
+  {"question": "What is the maximum house size supported under the housing mission?", "expected_source": "pmay_housing_guidelines.pdf"},
+  {"question": "What is the loan limit for the credit linked subsidy for EWS and LIG?", "expected_source": "pmay_housing_guidelines.pdf"},
+  {"question": "How much central assistance is given per EWS house in affordable housing in partnership?", "expected_source": "pmay_housing_guidelines.pdf"},
+  {"question": "Who counts as a beneficiary family under PMAY Urban?", "expected_source": "pmay_housing_guidelines.pdf"},
+  {"question": "Can a beneficiary take benefit under more than one component of the housing mission?", "expected_source": "pmay_housing_guidelines.pdf"},
+
+  {"question": "How many families does AB PM-JAY target?", "expected_source": ["pmjay_beneficiary_identification.pdf", "pmjay_operational_guidelines.pdf", "pmjay_grievance_redressal.pdf"]},
+  {"question": "What documents should a beneficiary bring for identification under PM-JAY?", "expected_source": ["pmjay_beneficiary_identification.pdf", "pmjay_operational_guidelines.pdf"]},
+  {"question": "How can a new family member be added to an existing PM-JAY family?", "expected_source": ["pmjay_beneficiary_identification.pdf", "pmjay_operational_guidelines.pdf"]},
+  {"question": "Within how much time is the insurer expected to approve a beneficiary?", "expected_source": ["pmjay_beneficiary_identification.pdf", "pmjay_operational_guidelines.pdf"]},
+  {"question": "What happens if a PM-JAY beneficiary does not have an Aadhaar card?", "expected_source": ["pmjay_beneficiary_identification.pdf", "pmjay_operational_guidelines.pdf"]},
+
+  {"question": "What health cover does AB-NHPM provide per family?", "expected_source": ["pmjay_operational_guidelines.pdf", "pmjay_grievance_redressal.pdf"]},
+  {"question": "Is there any restriction on family size under AB-NHPM?", "expected_source": "pmjay_operational_guidelines.pdf"},
+  {"question": "For which treatments is pre-authorisation mandatory under AB-NHPM?", "expected_source": "pmjay_operational_guidelines.pdf"},
+  {"question": "How can states implement the scheme: through insurance, a trust, or both?", "expected_source": "pmjay_operational_guidelines.pdf"},
+  {"question": "What does the State Health Agency do under AB-NHPM?", "expected_source": "pmjay_operational_guidelines.pdf"},
+
+  {"question": "What is the helpline number for PM-JAY grievances?", "expected_source": "pmjay_grievance_redressal.pdf"},
+  {"question": "How many days does a grievance committee have to resolve a grievance?", "expected_source": "pmjay_grievance_redressal.pdf"},
+  {"question": "What is the turn-around time for emergency SOS grievances under PM-JAY?", "expected_source": "pmjay_grievance_redressal.pdf"},
+  {"question": "Who is the State Appellate Authority under PM-JAY?", "expected_source": "pmjay_grievance_redressal.pdf"},
+  {"question": "On which online portal can a PM-JAY grievance be registered?", "expected_source": "pmjay_grievance_redressal.pdf"},
+
+  {"question": "How much financial assistance is given per connection under PM Ujjwala Yojana?", "expected_source": ["pmuy_factsheet.pdf", "pmuy_sop.pdf"]},
+  {"question": "When was Ujjwala 2.0 launched?", "expected_source": "pmuy_factsheet.pdf"},
+  {"question": "What subsidy per cylinder was approved for PMUY beneficiaries in March 2023?", "expected_source": "pmuy_factsheet.pdf"},
+  {"question": "In whose name are PMUY LPG connections released?", "expected_source": ["pmuy_factsheet.pdf", "pmuy_sop.pdf"]},
+
+  {"question": "Which categories of women are eligible for the additional 75 lakh PMUY connections?", "expected_source": "pmuy_sop.pdf"},
+  {"question": "What documents are required to apply for a PMUY connection?", "expected_source": "pmuy_sop.pdf"},
+  {"question": "How much government support is given for a 5 kg single bottle connection under PMUY?", "expected_source": "pmuy_sop.pdf"},
+  {"question": "Which conditions exclude a household under the 14-point declaration for PMUY?", "expected_source": "pmuy_sop.pdf"},
+  {"question": "Can migrant families apply for a PMUY connection and what proof do they give?", "expected_source": "pmuy_sop.pdf"},
+  {"question": "What percentage of PMUY connections will be verified by OMC officials?", "expected_source": "pmuy_sop.pdf"},
+  {"question": "Are the first refill and stove free for Ujjwala beneficiaries?", "expected_source": "pmuy_sop.pdf"}
+]
